@@ -49,7 +49,7 @@ python zabbix_junk_triggers_tool.py
 
 ### 1. Подключение к Zabbix
 
-- **URL сервера** — полный адрес веб-интерфейса, например: `https://zabbix.company.local/zabbix` или `http://192.168.10.230/zabbix`.
+- **URL сервера** — полный адрес веб-интерфейса, например: `https://zabbix.company.local/zabbix` или `http://<ip_address>/zabbix`.
 - **Порт** — оставьте пустым, если используете стандартный порт из URL (80/443). Иначе укажите порт, например `8080`.
 
 ### 2. Авторизация
