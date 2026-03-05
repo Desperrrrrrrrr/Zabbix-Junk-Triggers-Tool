@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Build (PyInstaller)
+build/
+dist/
+*.spec.bak
+
+# Local config and history (per-machine)
+zabbix_junk_tool_config.json
+zabbix_junk_tool_history.csv
+zabbix_junk_tool_history.html
+zabbix_junk_tool_history.xlsx
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
